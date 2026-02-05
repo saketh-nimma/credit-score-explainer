@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Credit Score Explainer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>💳 Credit Score Explainer</h1>
+    <p>Adjust behaviors to see how credit scores are calculated.</p>
+
+    <div class="controls">
+      <label>Payment History (%)</label>
+      <input type="range" min="0" max="100" value="90" id="payment">
+      <span id="paymentVal">90%</span>
+
+      <label>Credit Utilization (%)</label>
+      <input type="range" min="0" max="100" value="30" id="utilization">
+      <span id="utilVal">30%</span>
+
+      <label>Credit History Length (Years)</label>
+      <input type="range" min="0" max="30" value="10" id="history">
+      <span id="historyVal">10</span>
+
+      <label>New Credit Inquiries</label>
+      <input type="range" min="0" max="10" value="1" id="inquiries">
+      <span id="inqVal">1</span>
+
+      <label>Credit Mix (Accounts)</label>
+      <input type="range" min="0" max="10" value="4" id="mix">
+      <span id="mixVal">4</span>
+    </div>
+
+    <div class="score-box">
+      <h2>Your Estimated Credit Score</h2>
+      <div id="score">720</div>
+      <p id="rating">Good</p>
+    </div>
+
+    <canvas id="scoreChart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
