@@ -1,0 +1,53 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls label {
+  font-weight: 600;
+  display: block;
+  margin-top: 20px;
+}
+
+input[type=range] {
+  width: 100%;
+}
+
+span {
+  font-weight: 500;
+}
+
+.score-box {
+  text-align: center;
+  margin: 30px 0;
+}
+
+#score {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+#rating {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+canvas {
+  max-height: 300px;
+}
